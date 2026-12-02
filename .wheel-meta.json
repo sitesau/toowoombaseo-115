@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1065,
+  "structure": "umbrella",
+  "slug": "toowoombaseo-115",
+  "project": "seo-services-toowoomba-pros-and-cons-6f6558cdecb1d95af3e0b30bd0",
+  "parent_t1_ref": "toowoombaseo-158",
+  "node_role": "feeder",
+  "money_target": "toowoombaseo.com.au",
+  "primary_kw": "seo services toowoomba pros and cons",
+  "intended_url": "https://sitesau.github.io/toowoombaseo-115/",
+  "tier": "T2",
+  "writeback_nonce": "58b8011ff1cef8ad",
+  "links": [
+    {
+      "target_url": "https://aumedia.neocities.org/seo-services-toowoomba-common-mistakes-bad5cc0f6a9a2fef25b5c544/",
+      "anchor": "this seo services toowoomba common mistakes guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
